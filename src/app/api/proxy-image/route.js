@@ -16,6 +16,7 @@ export async function GET(request) {
       'hireagent.co',
       'api.indoviaholdings.com',
       'api.uat.indoviaholdings.com',
+      'jackson-uat-api.remedyhealthclinic.online',
       'c.animaapp.com',
       'lh3.googleusercontent.com',
     ];

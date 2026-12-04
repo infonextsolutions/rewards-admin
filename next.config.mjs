@@ -29,6 +29,10 @@ const nextConfig = {
         protocol: "https",
         hostname: "**.indoviaholdings.com",
       },
+      {
+        protocol: "https",
+        hostname: "jackson-uat-api.remedyhealthclinic.online",
+      },
     ],
   },
   eslint: {
